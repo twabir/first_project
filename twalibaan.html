@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talibase - Hero Section</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #0d1f39; /* Deep navy */
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    .hero {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        padding: 0 80px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Curved abstract line */
+    .curve {
+        position: absolute;
+        top: -15%;
+        left: 15%;
+        width: 1000px;
+        height: 900px;
+        border: 80px solid rgba(255,255,255,0.12);
+        border-color: rgba(255,255,255,0.12) transparent transparent transparent;
+        border-radius: 50%;
+        transform: rotate(30deg);
+        z-index: 0;
+    }
+
+    /* Left text area */
+    .left-info {
+        width: 32%;
+        z-index: 2;
+    }
+
+    .left-info h3 {
+        font-size: 14px;
+        letter-spacing: 2px;
+        color: #cbd5e1;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+    }
+
+    .left-info h1 {
+        font-size: 40px;
+        line-height: 1.3;
+        font-weight: 700;
+    }
+
+    /* Hero card */
+    .hero-card {
+        background: #276f9b;
+        padding: 40px;
+        border-radius: 12px;
+        width: 420px;
+        margin-left: 70px;
+        z-index: 2;
+    }
+
+    .hero-card small {
+        letter-spacing: 1px;
+        color: #e2e8f0;
+    }
+
+    .hero-card h2 {
+        margin-top: 15px;
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-card p {
+        margin-top: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #e2e8f0;
+    }
+
+    .hero-card button {
+        margin-top: 25px;
+        background: #0d1f39;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 25px;
+        color: white;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    .hero-card button:hover {
+        background: #16305a;
+    }
+
+    /* Right image */
+    .hero-image {
+        width: 380px;
+        height: 280px;
+        margin-left: 25px;
+        border-radius: 14px;
+        overflow: hidden;
+        z-index: 2;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="curve"></div>
+
+    <!-- Left Talibase Label -->
+    <div class="left-info">
+        <h3>TALIBASE • DESIGN</h3>
+        <h1>How to be <br> the Two-time RASC champions</h1>
+    </div>
+
+    <!-- Center Card -->
+    <div class="hero-card">
+        <small>CREATIVE DIGITAL SOLUTIONS</small>
+        <h2>Crafting Hero Sections <br> That Inspire</h2>
+        <p>
+            At Talibase, we transform ideas into beautiful digital experiences.
+            Learn how to design hero sections that communicate clearly and attract instantly.
+        </p>
+
+        <button>Learn More</button>
+    </div>
+
+    <!-- Right Image -->
+    <div class="hero-image">
+        <img src="https://www.bing.com/ck/a?!&&p=23edd70c194c806c15e487b5d24a28c52cdc555049e7985d147249af936c0dc0JmltdHM9MTc2NDIwMTYwMA&ptn=3&ver=2&hsh=4&fclid=23c59bad-bb68-6114-1a08-8fddba4f606f&u=a1L2ltYWdlcy9zZWFyY2g_cT10YWxpYmFzZStsb2dvJmlkPTBEQUVEQjBCRjQ5QjMxQTY0MjJEODVCQ0YwQTUxOTI4MTY5RDE0RDkmRk9STT1JQUNGSVI">
+    </div>
+</section>
+
+</body>
+</html>
